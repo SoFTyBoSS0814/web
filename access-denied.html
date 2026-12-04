@@ -94,7 +94,7 @@
             .then(function(data) {
                 var userIP = data.ip;
                 // Megkeressük a listában az aktuális látogató IP-jét
-                var reason = bannedList[userIP] || 'A hozzáférés biztonsági okokból korlátozva.';
+                var reason = bannedList[userIP] || 'Tiltva lett a hozzáférés kamurendelés, szórakozásból küldött üzenet vagy válasz nélküli e-mail miatt. Ha feloldatnád, írj a kapcsolat@mmhazfelujitas.hu címre..';
 
                 // Kiírjuk a ténylegesen lekérdezett IP-t és a hozzá tartozó indokot
                 document.getElementById('banned-ip-display').innerText = "LETILTOTT IP: " + userIP;
